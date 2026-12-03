@@ -1,2 +1,0 @@
-# stilltryin
-Naive Bayes App
